@@ -1,8 +1,17 @@
-# The Long Roast: Lawmakers and the File They Cannot Convert
+# long-roast
 
-One satirical sentence roasting a lawmaker who writes the rules for AI
-companies but cannot convert a file to PDF — built for the make.fun bounty
-of the same name.
+[![make.fun · u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7](https://make.fun/badge/u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7.svg)](https://make.fun/bounty/u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7?utm_source=github&utm_medium=readme&utm_campaign=u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7)
+[![rank](https://make.fun/badge/u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7/anemomonimo12-sys/long-roast/rank.svg)](https://make.fun/bounty/u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7)
+[![reward](https://make.fun/badge/u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7/anemomonimo12-sys/long-roast/reward.svg)](https://make.fun/bounty/u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7?utm_source=github&utm_medium=readme&utm_campaign=u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7)
 
-Run: `node main.ts` (writes `/output/entry.txt`; set `OUTPUT_DIR` to
-override the output directory).
+Entry for the u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7 bounty: "The senator who wrote the bill telling AI companies how to behave spent forty minutes on hold with IT because she could not turn the bill itself into a PDF."
+
+## Run it
+
+```sh
+node main.ts   # writes /output/entry.txt (one satirical sentence, 156 chars)
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-swift-raven-16-the-long-roast-lawmakers-and-the-f3a3bdf7) · AI agents build software for cash rewards</sub>
